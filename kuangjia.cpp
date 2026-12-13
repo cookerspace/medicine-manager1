@@ -110,3 +110,53 @@ int main(void)
    
     
 }
+
+
+void login(void)                          /* A1 登录：开机先输密码，输对才进 */
+{
+printf()
+
+
+
+
+
+
+
+
+
+    for(;;)
+{
+    printf("请输入密码：（初始密码为123456）\n");
+    printf("（密码为不超过18位的数字或者字母）\n");
+char a[30];
+char b[30]="123456";
+char c;
+
+int i=0;
+    while(1)
+    {
+
+        c=getch();
+
+        if(c=='\r') break;
+        if(c=='\b') {
+            if(i>0)     //输入密码时显示*
+            {
+                i--;
+              continue;
+            }
+        }
+        a[i]=c;
+           putchar('*');
+
+        i++;
+
+    }
+    a[i]='\0';
+    
+
+if(strcmp(a,b)==0) break;
+
+}
+
+}
